@@ -21,5 +21,6 @@ def index():
 
 
 if __name__=="__main__":
-    app.run(debug=True)
+    app.run(debug=True)   ### .run can rerun application when program is saved after changes 
+
 
