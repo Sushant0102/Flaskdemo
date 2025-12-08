@@ -1,6 +1,6 @@
 # base image 
 
-FROM python=3.10
+FROM python:3.10
 
 #workdir
 
@@ -8,7 +8,7 @@ WORKDIR /app
 
 # copy 
 
-COPY ./app
+COPY . .
 
 # run
 
@@ -16,7 +16,7 @@ RUN pip install -r requirements.txt
 
 # port 
 
-EXPORT 5000
+EXPOSE 5000
 
 # command 
 
